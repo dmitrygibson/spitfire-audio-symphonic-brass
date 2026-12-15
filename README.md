@@ -75,3 +75,4 @@ Yes. The library loads as a VST3 instrument, and the plugin exposes all articula
 Spitfire Audio Symphonic Brass is a product of Spitfire Audio Holdings Ltd. Spitfire Audio, Symphonic Brass and related marks are trademarks of their respective owner. Windows is a trademark of Microsoft Corporation. All other product names are acknowledged as the property of their respective owners.
 
 <!-- m:075d2413ae -->
+
